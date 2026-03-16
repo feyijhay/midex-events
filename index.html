@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Midex Events</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>history.scrollRestoration = 'manual';</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <img src="images/midexnewlogo.png" alt="Midex Events Logo" class="nav-logo-img" />
+      <span class="nav-logo-text">Midex <span>Events</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <!-- <div class="hero-badge"><i class="fas fa-star"></i> Professional Event Management</div> -->
+      <p class="hero-sub">Welcome to Midex Events</p>
+      <h1>Creating Seamless Events Because Your Every Moment Matters</h1>
+      <p class="hero-tagline">We specialize in professional event planning, coordination, and ushering services designed to make your celebrations organized, elegant, and stress-free. From intimate gatherings to large celebrations, we ensure every detail is carefully managed so you can focus on enjoying your special moments.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Let's Plan Your Event</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <!-- <div class="hero-stats">
+        <div class="stat"><span>100+</span><p>Events Managed</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>5★</span><p>Client Rating</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>3+</span><p>Years Experience</p></div>
+      </div> -->
+    </div>
+    <div class="hero-scroll"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- BRAND STATEMENT -->
+  <section class="closing">
+    <div class="container closing-inner">
+      <h2>Midex Events</h2>
+      <p>We understand that every celebration represents an important moment in someone's life. Our goal is to ensure that these moments are beautifully organized, professionally managed, and truly memorable.</p>
+      <p>Whether you need full event planning, coordination, or professional ushering services, we are committed to delivering excellence and making every event a smooth and enjoyable experience.</p>
+      <p class="closing-tagline">Turning your moments into memories.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img src="images/midex.jpg" alt="Mide - Midex Events" />
+        <p class="about-img-caption"><em>Midex of Midex Events</em></p>
+      </div>
+      <div class="about-text">
+        <!-- <p class="section-label">Who We Are</p> -->
+        <h2>Olamide Akinmuleya</h2>
+        <p class="about-title">Founder, Midex Events</p>
+        <p>A brand built on the belief that every moment deserves thoughtful planning and flawless execution.</p>
+        <p>With a background in Guidance & Counseling, Olamide brings a unique perspective into the event industry. Her training allows her to understand people, manage different personalities, communicate effectively with clients and vendors, and handle the emotional and logistical demands that come with planning important life events.</p>
+        <p>She believes that behind every successful event is not just planning, but intentional listening, attention to detail, and a deep understanding of what truly matters to the client. Through Midex Events, she ensures that every event — big or small — is handled with care, professionalism, and precision.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <!-- <p class="section-label center">What We Do</p> -->
+      <h2 class="center">Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fas fa-calendar-check"></i>
+          <h3>Event Planning</h3>
+          <p>We help clients plan their events from start to finish — handling logistics, vendor coordination, timelines, and overall event structure so every detail aligns with your vision.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-clipboard-list"></i>
+          <h3>Event Coordination</h3>
+          <p>Already planned your event? We step in to manage the day — overseeing vendors, managing the schedule, and ensuring everything runs to plan so you can enjoy every moment.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-user-tie"></i>
+          <h3>Professional Ushering</h3>
+          <p>Our trained ushers provide professional guest management — from welcoming guests to seating arrangements and maintaining order throughout your event.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-handshake"></i>
+          <h3>Vendor Coordination</h3>
+          <p>We communicate and work closely with all vendors involved in your event to ensure smooth collaboration and proper execution of every service.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-tasks"></i>
+          <h3>Event Support & Logistics</h3>
+          <p>We assist with event flow management, guest coordination, and general event support to maintain order and ensure your event runs smoothly from beginning to end.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-heart"></i>
+          <h3>Client Experience</h3>
+          <p>At the heart of everything we do is intentional listening, attention to detail, and a deep understanding of what truly matters to you and your guests.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="packages section" id="packages">
+    <div class="container">
+      <!-- <p class="section-label center">What's Included</p> -->
+      <h2 class="center">Service Packages</h2>
+      <div class="packages-grid">
+        <div class="package-card">
+          <div class="package-icon"><i class="fas fa-user-tie"></i></div>
+          <h3>Professional Ushering</h3>
+          <div class="package-price">&#8358;15,000 <span>per usher</span></div>
+          <p class="package-desc">Our trained ushers ensure that guests are properly welcomed and guided throughout the event.</p>
+          <ul class="package-list">
+            <li><i class="fas fa-check"></i> Guest reception and direction</li>
+            <li><i class="fas fa-check"></i> Seating assistance</li>
+            <li><i class="fas fa-check"></i> Guest coordination</li>
+            <li><i class="fas fa-check"></i> Maintaining order during the event</li>
+            <li><i class="fas fa-check"></i> Supporting overall event flow</li>
+          </ul>
+          <p class="package-ideal">Trained to maintain professionalism and hospitality at all times.</p>
+          <a href="#contact" class="btn-outline-wine">Book Now</a>
+        </div>
+
+        <div class="package-card featured">
+          <div class="package-ribbon">Most Popular</div>
+          <div class="package-icon"><i class="fas fa-calendar-check"></i></div>
+          <h3>Full Event Planning</h3>
+          <div class="package-price">&#8358;500,000 <span>and above</span></div>
+          <p class="package-desc">Professional guidance from the beginning of the planning process all the way to the event day.</p>
+          <ul class="package-list">
+            <li><i class="fas fa-check"></i> Event concept development</li>
+            <li><i class="fas fa-check"></i> Vendor sourcing and coordination</li>
+            <li><i class="fas fa-check"></i> Budget guidance</li>
+            <li><i class="fas fa-check"></i> Event timeline planning</li>
+            <li><i class="fas fa-check"></i> Logistics management</li>
+            <li><i class="fas fa-check"></i> Full event day coordination</li>
+          </ul>
+          <p class="package-ideal">Ideal for weddings, corporate events, birthdays, and special celebrations.</p>
+          <a href="#contact" class="btn-primary">Book Now</a>
+        </div>
+
+        <div class="package-card">
+          <div class="package-icon"><i class="fas fa-clipboard-list"></i></div>
+          <h3>Event Day Coordination</h3>
+          <div class="package-price">&#8358;200,000 <span>and above</span></div>
+          <p class="package-desc">Already planned your event? Let us manage everything professionally on the day.</p>
+          <ul class="package-list">
+            <li><i class="fas fa-check"></i> Review of event plan and schedule</li>
+            <li><i class="fas fa-check"></i> Vendor coordination</li>
+            <li><i class="fas fa-check"></i> Guest management support</li>
+            <li><i class="fas fa-check"></i> Event timeline supervision</li>
+            <li><i class="fas fa-check"></i> Ensuring smooth event flow</li>
+          </ul>
+          <p class="package-ideal">Relax and enjoy your event while we handle the coordination.</p>
+          <a href="#contact" class="btn-outline-wine">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process section" id="process">
+    <div class="container">
+      <!-- <p class="section-label center">How We Work</p> -->
+      <h2 class="center">Our Process</h2>
+      <p class="why-intro center">At Midex Events, we follow a simple and effective process to ensure every event is well organized and successfully executed.</p>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-icon"><i class="fas fa-comments"></i></div>
+          <h3>Consultation</h3>
+          <p>We begin with a consultation to understand your event type, vision, expectations, and specific needs.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-icon"><i class="fas fa-pencil-ruler"></i></div>
+          <h3>Planning & Strategy</h3>
+          <p>We develop a structured plan that includes timelines, vendor coordination, and logistics to ensure everything is properly organized.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-icon"><i class="fas fa-people-arrows"></i></div>
+          <h3>Coordination & Preparation</h3>
+          <p>We work closely with vendors and service providers while preparing the event structure to ensure everything is in place before the event day.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-icon"><i class="fas fa-star"></i></div>
+          <h3>Event Day Management</h3>
+          <p>On the event day, we oversee all activities, coordinate vendors, manage guests, and ensure the event flows smoothly according to the plan.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-icon"><i class="fas fa-glass-cheers"></i></div>
+          <h3>Seamless Experience</h3>
+          <p>Our goal is to ensure the event runs effortlessly so clients can relax and enjoy every moment of their special day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION & VISION
+  <section class="mission section" id="mission">
+    <div class="container mission-grid">
+      <div class="mission-card">
+        <i class="fas fa-bullseye"></i>
+        <h3>Our Mission</h3>
+        <p>To provide professional event planning, coordination, and ushering services that create seamless and memorable experiences for our clients. We are committed to delivering events that are organized, elegant, and well managed while ensuring our clients feel supported and stress-free throughout the process.</p>
+      </div>
+      <div class="mission-card">
+        <i class="fas fa-eye"></i>
+        <h3>Our Vision</h3>
+        <p>To become a trusted and recognized event service brand known for professionalism, excellent client experience, and well-coordinated events. We aim to continuously grow and expand our services while maintaining a strong reputation for reliability, creativity, and exceptional event management.</p>
+      </div>
+    </div> -->
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why section" id="why">
+    <div class="container">
+      <!-- <p class="section-label center">Why Us</p> -->
+      <h2 class="center">Why Choose Midex Events</h2>
+      <p class="why-intro center">Planning an event requires more than just ideas — it requires organization, attention to detail, and the ability to manage people and processes effectively. At Midex Events, we combine creativity with structured planning to deliver seamless, memorable experiences.</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <i class="fas fa-user-check"></i>
+          <h3>Client-Centered Approach</h3>
+          <p>We take time to understand each client's vision, preferences, and expectations to ensure the event truly reflects their personality and goals.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-comments"></i>
+          <h3>Strong Communication Skills</h3>
+          <p>With a background in Guidance and Counseling, we understand the importance of listening, clear communication, and managing relationships throughout the planning process.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-search"></i>
+          <h3>Attention to Detail</h3>
+          <p>Every aspect of your event matters — from guest management to timing and coordination. We pay close attention to the details that make an event smooth and successful.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-award"></i>
+          <h3>Professionalism & Reliability</h3>
+          <p>We are committed to delivering services with professionalism, organization, and dedication, ensuring clients feel confident and supported throughout their event journey.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-smile"></i>
+          <h3>Stress-Free Experience</h3>
+          <p>Our goal is to take the pressure off our clients so they can focus on enjoying their special moments while we handle the coordination behind the scenes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <!-- <p class="section-label center">Our Work</p> -->
+      <h2 class="center">Past Events</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="images/event1.jpg" alt="Event 1" /></div>
+        <div class="gallery-item"><img src="images/event2.jpg" alt="Event 2" /></div>
+        <div class="gallery-item"><img src="images/event3.jpg" alt="Event 3" /></div>
+        <div class="gallery-item"><img src="images/event4.jpg" alt="Event 4" /></div>
+        <div class="gallery-item"><img src="images/event5.jpg" alt="Event 5" /></div>
+        <div class="gallery-item"><img src="images/ushers.jpg" alt="Midex Ushers" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <!-- <p class="section-label center">Kind Words</p> -->
+      <h2 class="center">What Our Clients Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p>"I didn't have to worry about a single thing. Midex Events handled everything from start to finish and I had the most memorable celebration. Truly stress-free!"</p>
+          <div class="client">
+            <strong>Amara & Chidi</strong>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>"The ushers were absolutely professional. Every guest was well attended to, properly guided, and made to feel welcome throughout the event. Outstanding service!"</p>
+          <div class="client">
+            <strong>Tunde Adeyemi</strong>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>"Midex Events coordinated my birthday party so beautifully. The planning, the flow, the attention to detail — everything was perfect. I just showed up and enjoyed my day!"</p>
+          <div class="client">
+            <strong>Ngozi Okafor</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <!-- <p class="section-label center">Got Questions?</p> -->
+      <h2 class="center">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How early should I book Midex Events?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>It is advisable to book at least 1–3 months before your event to allow enough time for proper planning and coordination.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Do you only handle weddings?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>No. We handle a variety of events including weddings, birthdays, corporate events, social gatherings, and private celebrations.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Do you work with other vendors?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. We collaborate with different vendors such as decorators, photographers, caterers, and makeup artists to ensure a well-coordinated event.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Can I hire only ushers for my event?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Our ushering services can be booked independently for events that require professional guest management.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Do you travel outside Akure for events?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. We can coordinate events outside Akure depending on the client's request and arrangements.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-info">
+        <!-- <p class="section-label">Get In Touch</p> -->
+        <h2>Let's Create Something Beautiful</h2>
+        <p>Ready to start planning? Reach out and let's bring your vision to life.</p>
+        <ul class="contact-details">
+          <li><i class="fas fa-phone"></i> 09159852999</li>
+          <li><i class="fas fa-envelope"></i> midexeventsandmore@gmail.com</li>
+          <li><i class="fas fa-map-marker-alt"></i> Akure, Ondo State <span style="color: var(--gold); font-size:0.85rem;">(Available to travel)</span></li>
+        </ul>
+        <div class="socials">
+          <a href="https://www.instagram.com/midex_events" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/search/top?q=Midex%20events" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://wa.me/2348102292656" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.tiktok.com/@midex_events" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <!-- <img src="images/midexnewlogo.png" alt="Midex Events" class="footer-logo" />
+      <p class="footer-tagline">Turning your moments into memories.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/midex_events" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/search/top?q=Midex%20events" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://wa.me/2348102292656" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@midex_events" target="_blank"><i class="fab fa-tiktok"></i></a> -->
+      </div>
+      <p class="footer-copy">&copy; 2026 Midex Events. All rights reserved.</p>
+      <p class="footer-dev">Developed by <a href="https://wa.me/2348125540400" target="_blank">KDtech</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Force scroll to top on page load
+    history.scrollRestoration = 'manual';
+    window.addEventListener('beforeunload', () => window.scrollTo(0, 0));
+    window.addEventListener('load', () => window.scrollTo(0, 0));
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      btn.classList.toggle('open');
+      answer.classList.toggle('open');
+    }
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+    // Smooth scroll active nav highlight
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 80) current = s.getAttribute('id');
+      });
+      navLinks.forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
